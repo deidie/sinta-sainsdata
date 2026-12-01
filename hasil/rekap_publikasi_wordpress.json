@@ -1,35 +1,35 @@
 {
   "versi": 1,
-  "dibuat_utc": "2026-11-22T06:52:23.841862+00:00",
+  "dibuat_utc": "2026-12-01T10:58:25.315003+00:00",
   "sumber": "GARUDA + katalog profil jurnal SINTA",
-  "garuda_diperbarui_utc": "2026-11-22T06:48:54.758696+00:00",
-  "peringkat_jurnal_diperbarui_utc": "2026-11-22T06:52:23.736745+00:00",
+  "garuda_diperbarui_utc": "2026-12-01T10:55:05.778119+00:00",
+  "peringkat_jurnal_diperbarui_utc": "2026-12-01T10:58:25.241374+00:00",
   "pemeriksaan_sinta_utc": "2026-11-21T18:03:55.716870+00:00",
   "pemeriksaan_sinta_terbatas": true,
   "tabel_per_dosen": [
     {
       "slug": "siddik",
       "nama": "Muhammad Siddik Hasibuan",
-      "garuda": 90,
+      "garuda": 93,
       "S1": 0,
       "S2": 3,
       "S3": 12,
-      "S4": 31,
+      "S4": 32,
       "S5": 5,
       "S6": 4,
-      "belum_tercocokkan": 35
+      "belum_tercocokkan": 37
     },
     {
       "slug": "dedi",
       "nama": "Muhammad Dedi Irawan",
-      "garuda": 180,
+      "garuda": 181,
       "S1": 1,
       "S2": 3,
       "S3": 19,
       "S4": 57,
       "S5": 19,
       "S6": 0,
-      "belum_tercocokkan": 81
+      "belum_tercocokkan": 82
     },
     {
       "slug": "rakhmat",
@@ -46,11 +46,11 @@
     {
       "slug": "aidil",
       "nama": "Aidil Halim Lubis",
-      "garuda": 46,
+      "garuda": 47,
       "S1": 0,
       "S2": 0,
       "S3": 2,
-      "S4": 25,
+      "S4": 26,
       "S5": 4,
       "S6": 0,
       "belum_tercocokkan": 15
@@ -70,27 +70,38 @@
     {
       "slug": "puji",
       "nama": "Puji Sari Ramadhan",
-      "garuda": 87,
+      "garuda": 89,
       "S1": 0,
       "S2": 2,
       "S3": 0,
-      "S4": 38,
+      "S4": 39,
       "S5": 13,
       "S6": 0,
-      "belum_tercocokkan": 34
+      "belum_tercocokkan": 35
     }
   ],
   "tabel_per_tahun": [
     {
+      "tahun": 2027,
+      "publikasi": 1,
+      "S1": 0,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "belum_tercocokkan": 1
+    },
+    {
       "tahun": 2026,
-      "publikasi": 53,
+      "publikasi": 58,
       "S1": 0,
       "S2": 1,
       "S3": 5,
-      "S4": 16,
+      "S4": 19,
       "S5": 3,
       "S6": 0,
-      "belum_tercocokkan": 28
+      "belum_tercocokkan": 30
     },
     {
       "tahun": 2025,
@@ -160,14 +171,14 @@
     },
     {
       "tahun": 2019,
-      "publikasi": 19,
+      "publikasi": 20,
       "S1": 0,
       "S2": 0,
       "S3": 0,
       "S4": 6,
       "S5": 5,
       "S6": 0,
-      "belum_tercocokkan": 8
+      "belum_tercocokkan": 9
     },
     {
       "tahun": 2018,
@@ -215,16 +226,16 @@
     }
   ],
   "rekap_prodi": {
-    "garuda_unik": 499,
-    "garuda_rekaman_per_dosen": 568,
+    "garuda_unik": 506,
+    "garuda_rekaman_per_dosen": 575,
     "peringkat_jurnal": {
       "S1": 1,
       "S2": 8,
       "S3": 49,
-      "S4": 187,
+      "S4": 190,
       "S5": 61,
       "S6": 4,
-      "belum_tercocokkan": 189
+      "belum_tercocokkan": 193
     },
     "peringkat_artikel_doi_terverifikasi": 11
   },

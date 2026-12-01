@@ -1,13 +1,13 @@
 {
-  "waktu": "2026-11-22T06:52:23.634759+00:00",
+  "waktu": "2026-12-01T10:58:25.170465+00:00",
   "nama_jurnal_dalam_katalog": 59,
   "jurnal_unik_tercocokkan": 59,
-  "rekaman_dengan_rank_jurnal_teramati": 361,
+  "rekaman_dengan_rank_jurnal_teramati": 364,
   "rekaman_dengan_rank_artikel_terverifikasi": 11,
-  "rekaman_tanpa_rank_jurnal": 207,
+  "rekaman_tanpa_rank_jurnal": 211,
   "alasan": {
-    "profil_sinta_resmi_terindeks": 361,
-    "nama_belum_ditemukan": 207
+    "profil_sinta_resmi_terindeks": 364,
+    "nama_belum_ditemukan": 211
   },
   "jurnal_belum_tercocokkan": [
     {
@@ -15,12 +15,12 @@
       "rekaman": 11
     },
     {
-      "nama": "Jurnal Pengabdian Masyarakat IPTEK",
+      "nama": "Jurnal Sistem Komputer Triguna Dharma (JURSIK TGD)",
       "rekaman": 6
     },
     {
-      "nama": "Jurnal Sistem Komputer Triguna Dharma (JURSIK TGD)",
-      "rekaman": 5
+      "nama": "Jurnal Pengabdian Masyarakat IPTEK",
+      "rekaman": 6
     },
     {
       "nama": "International Conference on Sciences Development and Technology The 1st ICoSDTech 2021",
@@ -251,6 +251,14 @@
       "rekaman": 1
     },
     {
+      "nama": "Indonesian Journal of Multidisciplinary on Social and Technology",
+      "rekaman": 1
+    },
+    {
+      "nama": "HORIZON: Indonesian Journal of Multidisciplinary",
+      "rekaman": 1
+    },
+    {
       "nama": "Jurnal Media Infotama",
       "rekaman": 1
     },
@@ -355,10 +363,6 @@
       "rekaman": 1
     },
     {
-      "nama": "JITSI : Jurnal Ilmiah Teknologi Sistem Informasi",
-      "rekaman": 1
-    },
-    {
       "nama": "Journal of Information System Management (JOISM)",
       "rekaman": 1
     },
@@ -419,6 +423,14 @@
       "rekaman": 1
     },
     {
+      "nama": "J-SAKTI (Jurnal Sains Komputer dan Informatika)",
+      "rekaman": 1
+    },
+    {
+      "nama": "JITSI : Jurnal Ilmiah Teknologi Sistem Informasi",
+      "rekaman": 1
+    },
+    {
       "nama": "G-Tech: Jurnal Teknologi Terapan",
       "rekaman": 1
     },
@@ -463,10 +475,6 @@
       "rekaman": 1
     },
     {
-      "nama": "TEKNOLOGI: Jurnal Ilmiah Sistem Informasi",
-      "rekaman": 1
-    },
-    {
       "nama": "Da'watuna: Journal of Communication and Islamic Broadcasting",
       "rekaman": 1
     },
@@ -488,6 +496,10 @@
     },
     {
       "nama": "Brahmana : Jurnal Penerapan Kecerdasan Buatan",
+      "rekaman": 1
+    },
+    {
+      "nama": "TEKNOLOGI: Jurnal Ilmiah Sistem Informasi",
       "rekaman": 1
     },
     {

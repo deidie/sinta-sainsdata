@@ -1,26 +1,35 @@
 {
-  "diperbarui_utc": "2026-11-22T06:52:23.736745+00:00",
+  "diperbarui_utc": "2026-12-01T10:58:25.241374+00:00",
   "jenis_rekap": "Peringkat terkini jurnal SINTA pada sumber terindeks resmi, BUKAN akreditasi historis artikel",
-  "rekaman_per_dosen_dengan_duplikasi_kolaborasi": 568,
-  "artikel_unik_prodi": 499,
+  "rekaman_per_dosen_dengan_duplikasi_kolaborasi": 575,
+  "artikel_unik_prodi": 506,
   "rekap_unik_prodi": {
     "S1": 1,
     "S2": 8,
     "S3": 49,
-    "S4": 187,
+    "S4": 190,
     "S5": 61,
     "S6": 4,
-    "belum_tercocokkan": 189
+    "belum_tercocokkan": 193
   },
   "rekap_tahunan_unik_prodi": {
+    "2027": {
+      "S1": 0,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0,
+      "belum_tercocokkan": 1
+    },
     "2026": {
       "S1": 0,
       "S2": 1,
       "S3": 5,
-      "S4": 16,
+      "S4": 19,
       "S5": 3,
       "S6": 0,
-      "belum_tercocokkan": 28
+      "belum_tercocokkan": 30
     },
     "2025": {
       "S1": 0,
@@ -83,7 +92,7 @@
       "S4": 6,
       "S5": 5,
       "S6": 0,
-      "belum_tercocokkan": 8
+      "belum_tercocokkan": 9
     },
     "2018": {
       "S1": 0,
@@ -126,25 +135,34 @@
     {
       "slug": "siddik",
       "nama": "Muhammad Siddik Hasibuan",
-      "rekaman": 90,
+      "rekaman": 93,
       "peringkat_jurnal": {
         "S1": 0,
         "S2": 3,
         "S3": 12,
-        "S4": 31,
+        "S4": 32,
         "S5": 5,
         "S6": 4,
-        "belum_tercocokkan": 35
+        "belum_tercocokkan": 37
       },
       "per_tahun": {
+        "2027": {
+          "S1": 0,
+          "S2": 0,
+          "S3": 0,
+          "S4": 0,
+          "S5": 0,
+          "S6": 0,
+          "belum_tercocokkan": 1
+        },
         "2026": {
           "S1": 0,
           "S2": 0,
           "S3": 1,
-          "S4": 2,
+          "S4": 3,
           "S5": 0,
           "S6": 0,
-          "belum_tercocokkan": 6
+          "belum_tercocokkan": 7
         },
         "2025": {
           "S1": 0,
@@ -241,7 +259,7 @@
     {
       "slug": "dedi",
       "nama": "Muhammad Dedi Irawan",
-      "rekaman": 180,
+      "rekaman": 181,
       "peringkat_jurnal": {
         "S1": 1,
         "S2": 3,
@@ -249,7 +267,7 @@
         "S4": 57,
         "S5": 19,
         "S6": 0,
-        "belum_tercocokkan": 81
+        "belum_tercocokkan": 82
       },
       "per_tahun": {
         "2026": {
@@ -322,7 +340,7 @@
           "S4": 1,
           "S5": 2,
           "S6": 0,
-          "belum_tercocokkan": 0
+          "belum_tercocokkan": 1
         },
         "2018": {
           "S1": 0,
@@ -444,12 +462,12 @@
     {
       "slug": "aidil",
       "nama": "Aidil Halim Lubis",
-      "rekaman": 46,
+      "rekaman": 47,
       "peringkat_jurnal": {
         "S1": 0,
         "S2": 0,
         "S3": 2,
-        "S4": 25,
+        "S4": 26,
         "S5": 4,
         "S6": 0,
         "belum_tercocokkan": 15
@@ -459,7 +477,7 @@
           "S1": 0,
           "S2": 0,
           "S3": 0,
-          "S4": 1,
+          "S4": 2,
           "S5": 1,
           "S6": 0,
           "belum_tercocokkan": 2
@@ -584,25 +602,25 @@
     {
       "slug": "puji",
       "nama": "Puji Sari Ramadhan",
-      "rekaman": 87,
+      "rekaman": 89,
       "peringkat_jurnal": {
         "S1": 0,
         "S2": 2,
         "S3": 0,
-        "S4": 38,
+        "S4": 39,
         "S5": 13,
         "S6": 0,
-        "belum_tercocokkan": 34
+        "belum_tercocokkan": 35
       },
       "per_tahun": {
         "2026": {
           "S1": 0,
           "S2": 0,
           "S3": 0,
-          "S4": 2,
+          "S4": 3,
           "S5": 2,
           "S6": 0,
-          "belum_tercocokkan": 7
+          "belum_tercocokkan": 8
         },
         "2025": {
           "S1": 0,

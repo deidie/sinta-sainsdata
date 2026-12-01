@@ -1,14 +1,14 @@
 {
-  "diperbarui_utc": "2026-11-22T06:52:23.634759+00:00",
-  "total_rekaman": 568,
+  "diperbarui_utc": "2026-12-01T10:58:25.170465+00:00",
+  "total_rekaman": 575,
   "artikel_sinta_terverifikasi": 11,
-  "artikel_belum_terverifikasi": 557,
-  "artikel_dengan_peringkat_jurnal_terkini": 361,
+  "artikel_belum_terverifikasi": 564,
+  "artikel_dengan_peringkat_jurnal_terkini": 364,
   "dosen": [
     {
       "slug": "siddik",
       "nama": "Muhammad Siddik Hasibuan",
-      "total": 90,
+      "total": 93,
       "peringkat": {
         "S1": 0,
         "S2": 0,
@@ -16,11 +16,14 @@
         "S4": 0,
         "S5": 0,
         "S6": 0,
-        "belum_terverifikasi": 90
+        "belum_terverifikasi": 93
       },
       "per_tahun": {
+        "2027": {
+          "belum_terverifikasi": 1
+        },
         "2026": {
-          "belum_terverifikasi": 9
+          "belum_terverifikasi": 11
         },
         "2025": {
           "belum_terverifikasi": 10
@@ -57,7 +60,7 @@
     {
       "slug": "dedi",
       "nama": "Muhammad Dedi Irawan",
-      "total": 180,
+      "total": 181,
       "peringkat": {
         "S1": 0,
         "S2": 2,
@@ -65,7 +68,7 @@
         "S4": 0,
         "S5": 0,
         "S6": 0,
-        "belum_terverifikasi": 178
+        "belum_terverifikasi": 179
       },
       "per_tahun": {
         "2026": {
@@ -91,7 +94,7 @@
           "belum_terverifikasi": 9
         },
         "2019": {
-          "belum_terverifikasi": 3
+          "belum_terverifikasi": 4
         },
         "2018": {
           "belum_terverifikasi": 5
@@ -150,7 +153,7 @@
     {
       "slug": "aidil",
       "nama": "Aidil Halim Lubis",
-      "total": 46,
+      "total": 47,
       "peringkat": {
         "S1": 0,
         "S2": 0,
@@ -158,11 +161,11 @@
         "S4": 0,
         "S5": 0,
         "S6": 0,
-        "belum_terverifikasi": 46
+        "belum_terverifikasi": 47
       },
       "per_tahun": {
         "2026": {
-          "belum_terverifikasi": 4
+          "belum_terverifikasi": 5
         },
         "2025": {
           "belum_terverifikasi": 11
@@ -218,7 +221,7 @@
     {
       "slug": "puji",
       "nama": "Puji Sari Ramadhan",
-      "total": 87,
+      "total": 89,
       "peringkat": {
         "S1": 0,
         "S2": 0,
@@ -226,11 +229,11 @@
         "S4": 0,
         "S5": 0,
         "S6": 0,
-        "belum_terverifikasi": 87
+        "belum_terverifikasi": 89
       },
       "per_tahun": {
         "2026": {
-          "belum_terverifikasi": 11
+          "belum_terverifikasi": 13
         },
         "2025": {
           "belum_terverifikasi": 10
@@ -260,8 +263,11 @@
     }
   ],
   "rekap_tahunan": {
+    "2027": {
+      "belum_terverifikasi": 1
+    },
     "2026": {
-      "belum_terverifikasi": 46,
+      "belum_terverifikasi": 51,
       "S4": 7,
       "S3": 1,
       "S5": 1
@@ -286,7 +292,7 @@
       "belum_terverifikasi": 22
     },
     "2019": {
-      "belum_terverifikasi": 19
+      "belum_terverifikasi": 20
     },
     "2018": {
       "belum_terverifikasi": 12

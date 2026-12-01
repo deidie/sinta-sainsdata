@@ -1,28 +1,42 @@
 {
   "versi": 2,
-  "dibuat_tanggal": "2026-11-22",
+  "dibuat_tanggal": "2026-12-01",
   "sumber": "GARUDA + katalog jurnal SINTA + bukti periode terbit",
   "metode": "Peringkat tahun terbit diutamakan jika memiliki bukti; sumber lain memakai peringkat jurnal saat ini.",
-  "total_publikasi_unik": 499,
-  "total_sinta": 312,
+  "total_publikasi_unik": 506,
+  "total_sinta": 315,
   "peringkat": {
     "S1": 0,
     "S2": 9,
     "S3": 49,
-    "S4": 188,
+    "S4": 191,
     "S5": 62,
     "S6": 4
   },
   "per_tahun": [
     {
+      "tahun": 2027,
+      "publikasi": 1,
+      "sinta": 0,
+      "peringkat": {
+        "S1": 0,
+        "S2": 0,
+        "S3": 0,
+        "S4": 0,
+        "S5": 0,
+        "S6": 0
+      },
+      "historis_terverifikasi": 0
+    },
+    {
       "tahun": 2026,
-      "publikasi": 53,
-      "sinta": 27,
+      "publikasi": 58,
+      "sinta": 30,
       "peringkat": {
         "S1": 0,
         "S2": 1,
         "S3": 5,
-        "S4": 17,
+        "S4": 20,
         "S5": 4,
         "S6": 0
       },
@@ -114,7 +128,7 @@
     },
     {
       "tahun": 2019,
-      "publikasi": 19,
+      "publikasi": 20,
       "sinta": 11,
       "peringkat": {
         "S1": 0,
@@ -187,12 +201,12 @@
     {
       "slug": "siddik",
       "nama": "Muhammad Siddik Hasibuan",
-      "total": 48,
+      "total": 49,
       "peringkat": {
         "S1": 0,
         "S2": 3,
         "S3": 11,
-        "S4": 26,
+        "S4": 27,
         "S5": 4,
         "S6": 4
       },
@@ -229,12 +243,12 @@
     {
       "slug": "aidil",
       "nama": "Aidil Halim Lubis",
-      "total": 25,
+      "total": 26,
       "peringkat": {
         "S1": 0,
         "S2": 0,
         "S3": 2,
-        "S4": 20,
+        "S4": 21,
         "S5": 3,
         "S6": 0
       },
@@ -257,12 +271,12 @@
     {
       "slug": "puji",
       "nama": "Puji Sari Ramadhan",
-      "total": 51,
+      "total": 52,
       "peringkat": {
         "S1": 0,
         "S2": 2,
         "S3": 0,
-        "S4": 36,
+        "S4": 37,
         "S5": 13,
         "S6": 0
       },
@@ -994,6 +1008,21 @@
       "sinta_bukti_url": null,
       "url": "https://doi.org/10.55537/j-ibm.v6i2.1936",
       "peringkat_tampilan": 3,
+      "jenis_label": "jurnal_saat_ini"
+    },
+    {
+      "judul": "Analysis of Hyperparameter Effects on Random Forest Performance in Diabetes Classification",
+      "tahun": 2026,
+      "doi": "10.55537/cosie.v5i4.2013",
+      "jurnal": "Journal of Computer Science and Informatics Engineering Vol 5 No 4 (2026)",
+      "dosen": [
+        "siddik"
+      ],
+      "sinta_jurnal_kini": 4,
+      "sinta_saat_terbit": null,
+      "sinta_bukti_url": null,
+      "url": "https://doi.org/10.55537/cosie.v5i4.2013",
+      "peringkat_tampilan": 4,
       "jenis_label": "jurnal_saat_ini"
     },
     {
@@ -4089,6 +4118,21 @@
       "jenis_label": "jurnal_saat_ini"
     },
     {
+      "judul": "Religious Hate Speech Detection Using Naïve Bayes for Religious Moderation on Social Media X",
+      "tahun": 2026,
+      "doi": "10.55537/cosie.v5i4.1978",
+      "jurnal": "Journal of Computer Science and Informatics Engineering Vol 5 No 4 (2026)",
+      "dosen": [
+        "aidil"
+      ],
+      "sinta_jurnal_kini": 4,
+      "sinta_saat_terbit": null,
+      "sinta_bukti_url": null,
+      "url": "https://doi.org/10.55537/cosie.v5i4.1978",
+      "peringkat_tampilan": 4,
+      "jenis_label": "jurnal_saat_ini"
+    },
+    {
       "judul": "Sistem Pendukung Keputusan Calon Penerimaan Bantuan Program Indonesia Pintar Menggunakan Metode TOPSIS",
       "tahun": 2023,
       "doi": "10.54209/jatilima.v5i01.395",
@@ -4956,6 +5000,21 @@
       "sinta_bukti_url": null,
       "url": "https://doi.org/10.53513/jsk.v9i2.13445",
       "peringkat_tampilan": 5,
+      "jenis_label": "jurnal_saat_ini"
+    },
+    {
+      "judul": "Segmentasi Perbandingan Metode Sobel Dan Canny Dalam Deteksi Tepi Citra Telapak Tangan",
+      "tahun": 2026,
+      "doi": "10.53513/jursi.v5i6.12065",
+      "jurnal": "Jurnal Sistem Informasi Triguna Dharma (JURSI TGD) Vol. 5 No. 6 (2026): EDISI NOVEMBER 2026",
+      "dosen": [
+        "puji"
+      ],
+      "sinta_jurnal_kini": 4,
+      "sinta_saat_terbit": null,
+      "sinta_bukti_url": null,
+      "url": "https://doi.org/10.53513/jursi.v5i6.12065",
+      "peringkat_tampilan": 4,
       "jenis_label": "jurnal_saat_ini"
     }
   ]

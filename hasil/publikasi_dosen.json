@@ -1,6 +1,6 @@
 {
   "versi": "1.0",
-  "diperbarui_utc": "2026-11-22T06:48:54.758696+00:00",
+  "diperbarui_utc": "2026-12-01T10:55:05.778119+00:00",
   "sumber": "GARUDA dan halaman profil publik SINTA",
   "catatan": "Peringkat jurnal dan indeks Scopus setiap artikel belum diverifikasi otomatis.",
   "dosen": [
@@ -15,7 +15,7 @@
       ],
       "perlu_verifikasi_identitas_garuda": false,
       "status": "lengkap",
-      "jumlah_artikel_terambil": 90,
+      "jumlah_artikel_terambil": 93,
       "metrik_sinta": null,
       "metrik_sinta_status": "HTTP 403, dihentikan tanpa mencoba menghindari pembatasan",
       "publikasi_garuda": [
@@ -2233,6 +2233,79 @@
           "scopus_bukti_url": null,
           "jurnal_sinta_status_verifikasi": "profil_jurnal_resmi_terindeks",
           "jurnal_sinta_diperiksa": "2026-11-22"
+        },
+        {
+          "judul": "Penerapan Algoritma C4.5 dengan Teknik Pruning untuk Diagnosis Dini Penyakit Demam Berdarah",
+          "penulis": "Yuda Apriansyah; Muhammad Siddik Hasibuan; Yusuf Ramadhan Nasution",
+          "jurnal": "Indonesian Journal of Multidisciplinary on Social and Technology Vol. 5 No. 1 (2027): November - Februari",
+          "tahun": 2027,
+          "doi": "10.69693/ijmst.v5i1.14735",
+          "url_doi": "https://doi.org/10.69693/ijmst.v5i1.14735",
+          "url_garuda": "https://garuda.kemdiktisaintek.go.id/documents/detail/6898071",
+          "url_artikel": "https://journal.ilmudata.co.id/index.php/ijmst/article/view/14735/11350",
+          "peringkat_sinta": null,
+          "status_indeks_scopus": null,
+          "garuda_document_id": "6898071",
+          "garuda_author_id": "2406700",
+          "halaman_sumber": 10,
+          "sinta_status_verifikasi": "belum_terverifikasi",
+          "sinta_bukti_url": null,
+          "jurnal_sinta_url": null,
+          "jurnal_sinta_peringkat_terkini": null,
+          "scopus_status_verifikasi": "belum_terverifikasi",
+          "scopus_eid": null,
+          "scopus_url": null,
+          "scopus_bukti_url": null,
+          "jurnal_sinta_status_verifikasi": "nama_belum_ditemukan"
+        },
+        {
+          "judul": "Inovasi Desain Logo dan Kemasan Kopi Sebagai Strategi Peningkatan Daya Saing UMKM di Desa Pasi, Kabupaten Dairi",
+          "penulis": "Hidayah, Hamni; Tanjung, Nursitta Ramdhani; Hasibuan, Muhammad Siddik",
+          "jurnal": "HORIZON: Indonesian Journal of Multidisciplinary Vol. 4 No. 6 (2026): HORIZON: Indonesian Journal of Multidisciplinary (In-Press)",
+          "tahun": 2026,
+          "doi": "10.54373/hijm.v4i6.7696",
+          "url_doi": "https://doi.org/10.54373/hijm.v4i6.7696",
+          "url_garuda": "https://garuda.kemdiktisaintek.go.id/documents/detail/6935672",
+          "url_artikel": "https://ejournal.indo-intellectual.id/index.php/hijm/article/view/7696/4796",
+          "peringkat_sinta": null,
+          "status_indeks_scopus": null,
+          "garuda_document_id": "6935672",
+          "garuda_author_id": "2406700",
+          "halaman_sumber": 10,
+          "sinta_status_verifikasi": "belum_terverifikasi",
+          "sinta_bukti_url": null,
+          "jurnal_sinta_url": null,
+          "jurnal_sinta_peringkat_terkini": null,
+          "scopus_status_verifikasi": "belum_terverifikasi",
+          "scopus_eid": null,
+          "scopus_url": null,
+          "scopus_bukti_url": null,
+          "jurnal_sinta_status_verifikasi": "nama_belum_ditemukan"
+        },
+        {
+          "judul": "Analysis of Hyperparameter Effects on Random Forest Performance in Diabetes Classification",
+          "penulis": "Haris Pratama; Muhammad Siddik Hasibuan; Ahmad Taufik Al Afkari Siahaan",
+          "jurnal": "Journal of Computer Science and Informatics Engineering Vol 5 No 4 (2026)",
+          "tahun": 2026,
+          "doi": "10.55537/cosie.v5i4.2013",
+          "url_doi": "https://doi.org/10.55537/cosie.v5i4.2013",
+          "url_garuda": "https://garuda.kemdiktisaintek.go.id/documents/detail/6940082",
+          "url_artikel": "https://journal.aira.or.id/cosie/article/view/2013/926",
+          "peringkat_sinta": null,
+          "status_indeks_scopus": null,
+          "garuda_document_id": "6940082",
+          "garuda_author_id": "2406700",
+          "halaman_sumber": 10,
+          "sinta_status_verifikasi": "belum_terverifikasi",
+          "sinta_bukti_url": null,
+          "jurnal_sinta_url": "https://sinta.kemdiktisaintek.go.id/journals/profile/15325",
+          "jurnal_sinta_peringkat_terkini": 4,
+          "scopus_status_verifikasi": "belum_terverifikasi",
+          "scopus_eid": null,
+          "scopus_url": null,
+          "scopus_bukti_url": null,
+          "jurnal_sinta_status_verifikasi": "profil_jurnal_resmi_terindeks",
+          "jurnal_sinta_diperiksa": "2026-11-22"
         }
       ],
       "rekap_sinta": {
@@ -2242,12 +2315,12 @@
         "S4": 0,
         "S5": 0,
         "S6": 0,
-        "belum_terverifikasi": 90
+        "belum_terverifikasi": 93
       },
       "publikasi_scopus": [],
       "rekap_scopus": {
         "terverifikasi": 0,
-        "belum_terverifikasi": 90
+        "belum_terverifikasi": 93
       }
     },
     {
@@ -2261,7 +2334,7 @@
       ],
       "perlu_verifikasi_identitas_garuda": false,
       "status": "lengkap",
-      "jumlah_artikel_terambil": 180,
+      "jumlah_artikel_terambil": 181,
       "metrik_sinta": null,
       "metrik_sinta_status": "HTTP 403, dihentikan tanpa mencoba menghindari pembatasan",
       "publikasi_garuda": [
@@ -5632,30 +5705,6 @@
           "jurnal_sinta_diperiksa": "2026-11-22"
         },
         {
-          "judul": "Penerapan Metode AHP dan PROMETHEE untuk Rekomendasi Smartphone Berdasarkan Kebutuhan Pembeli",
-          "penulis": "Ary Santri Yuanda; Muhammad Dedi Irawan",
-          "jurnal": "JITSI : Jurnal Ilmiah Teknologi Sistem Informasi Vol 7 No 1 (2026)",
-          "tahun": 2026,
-          "doi": "10.62527/jitsi.7.1.546",
-          "url_doi": "https://doi.org/10.62527/jitsi.7.1.546",
-          "url_garuda": "https://garuda.kemdiktisaintek.go.id/documents/detail/6117111",
-          "url_artikel": "https://jurnal-itsi.org/index.php/jitsi/article/view/546/193",
-          "peringkat_sinta": null,
-          "status_indeks_scopus": null,
-          "garuda_document_id": "6117111",
-          "garuda_author_id": "1197451",
-          "halaman_sumber": 14,
-          "sinta_status_verifikasi": "belum_terverifikasi",
-          "sinta_bukti_url": null,
-          "jurnal_sinta_url": null,
-          "jurnal_sinta_peringkat_terkini": null,
-          "scopus_status_verifikasi": "belum_terverifikasi",
-          "scopus_eid": null,
-          "scopus_url": null,
-          "scopus_bukti_url": null,
-          "jurnal_sinta_status_verifikasi": "nama_belum_ditemukan"
-        },
-        {
           "judul": "SISTEM INFORMASI PENJUALAN DAN PERSEDIAAN PUPUK BERBASIS WEB MENGGUNAKAN METODE ECONOMIC ORDER QUANTITY",
           "penulis": "Muhammad Khairul Amri; Muhammad Dedi Irawan",
           "jurnal": "Journal of Information System Management (JOISM) Vol. 8 No. 1 (2026): Juni",
@@ -5717,7 +5766,7 @@
           "status_indeks_scopus": null,
           "garuda_document_id": "2984275",
           "garuda_author_id": "1197451",
-          "halaman_sumber": 15,
+          "halaman_sumber": 14,
           "sinta_status_verifikasi": "belum_terverifikasi",
           "sinta_bukti_url": null,
           "jurnal_sinta_url": "https://sinta.kemdiktisaintek.go.id/journals/profile/12420",
@@ -5963,7 +6012,7 @@
           "status_indeks_scopus": null,
           "garuda_document_id": "2809032",
           "garuda_author_id": "1197451",
-          "halaman_sumber": 16,
+          "halaman_sumber": 15,
           "sinta_status_verifikasi": "belum_terverifikasi",
           "sinta_bukti_url": null,
           "jurnal_sinta_url": "https://sinta.kemdiktisaintek.go.id/journals/profile/14660",
@@ -6207,7 +6256,7 @@
           "status_indeks_scopus": null,
           "garuda_document_id": "5447079",
           "garuda_author_id": "1197451",
-          "halaman_sumber": 17,
+          "halaman_sumber": 16,
           "sinta_status_verifikasi": "belum_terverifikasi",
           "sinta_bukti_url": null,
           "jurnal_sinta_url": null,
@@ -6453,7 +6502,7 @@
           "status_indeks_scopus": null,
           "garuda_document_id": "4784369",
           "garuda_author_id": "1197451",
-          "halaman_sumber": 18,
+          "halaman_sumber": 17,
           "sinta_status_verifikasi": "belum_terverifikasi",
           "sinta_bukti_url": null,
           "jurnal_sinta_url": null,
@@ -6683,6 +6732,54 @@
           "scopus_bukti_url": null,
           "jurnal_sinta_status_verifikasi": "profil_jurnal_resmi_terindeks",
           "jurnal_sinta_diperiksa": "2026-11-22"
+        },
+        {
+          "judul": "Teknik Keamanan Data Menggunakan Vigenere Cipher Dan Electronic Code Book (ECB)",
+          "penulis": "Adi Widarma; Helmi Fauzi Siregar; M Dedi Irawan",
+          "jurnal": "J-SAKTI (Jurnal Sains Komputer dan Informatika) Vol 3, No 2 (2019): EDISI SEPTEMBER",
+          "tahun": 2019,
+          "doi": "10.30645/j-sakti.v3i2.157",
+          "url_doi": "https://doi.org/10.30645/j-sakti.v3i2.157",
+          "url_garuda": "https://garuda.kemdiktisaintek.go.id/documents/detail/2340275",
+          "url_artikel": "https://tunasbangsa.ac.id/ejurnal/index.php/jsakti/article/view/157/139",
+          "peringkat_sinta": null,
+          "status_indeks_scopus": null,
+          "garuda_document_id": "2340275",
+          "garuda_author_id": "1197451",
+          "halaman_sumber": 18,
+          "sinta_status_verifikasi": "belum_terverifikasi",
+          "sinta_bukti_url": null,
+          "jurnal_sinta_url": null,
+          "jurnal_sinta_peringkat_terkini": null,
+          "scopus_status_verifikasi": "belum_terverifikasi",
+          "scopus_eid": null,
+          "scopus_url": null,
+          "scopus_bukti_url": null,
+          "jurnal_sinta_status_verifikasi": "nama_belum_ditemukan"
+        },
+        {
+          "judul": "Penerapan Metode AHP dan PROMETHEE untuk Rekomendasi Smartphone Berdasarkan Kebutuhan Pembeli",
+          "penulis": "Yuanda, Ary Santri; Irawan, Muhammad Dedi",
+          "jurnal": "JITSI : Jurnal Ilmiah Teknologi Sistem Informasi Vol 7 No 1 (2026)",
+          "tahun": 2026,
+          "doi": "10.62527/jitsi.7.1.546",
+          "url_doi": "https://doi.org/10.62527/jitsi.7.1.546",
+          "url_garuda": "https://garuda.kemdiktisaintek.go.id/documents/detail/6117111",
+          "url_artikel": "https://jurnal-itsi.org/index.php/jitsi/article/view/546/193",
+          "peringkat_sinta": null,
+          "status_indeks_scopus": null,
+          "garuda_document_id": "6117111",
+          "garuda_author_id": "1197451",
+          "halaman_sumber": 19,
+          "sinta_status_verifikasi": "belum_terverifikasi",
+          "sinta_bukti_url": null,
+          "jurnal_sinta_url": null,
+          "jurnal_sinta_peringkat_terkini": null,
+          "scopus_status_verifikasi": "belum_terverifikasi",
+          "scopus_eid": null,
+          "scopus_url": null,
+          "scopus_bukti_url": null,
+          "jurnal_sinta_status_verifikasi": "nama_belum_ditemukan"
         }
       ],
       "rekap_sinta": {
@@ -6692,12 +6789,12 @@
         "S4": 0,
         "S5": 0,
         "S6": 0,
-        "belum_terverifikasi": 178
+        "belum_terverifikasi": 179
       },
       "publikasi_scopus": [],
       "rekap_scopus": {
         "terverifikasi": 0,
-        "belum_terverifikasi": 180
+        "belum_terverifikasi": 181
       }
     },
     {
@@ -9371,30 +9468,6 @@
           "jurnal_sinta_diperiksa": "2026-11-22"
         },
         {
-          "judul": "Aplikasi Penjualan Dengan Metode Cross Selling Pada Toko Roti Mayco Bread",
-          "penulis": "Ayyina, Ayyina Nurhidayah; Rakhmat Kurniawan",
-          "jurnal": "TEKNOLOGI: Jurnal Ilmiah Sistem Informasi Vol 15 No 2 (2025): July",
-          "tahun": 2025,
-          "doi": "10.26594/teknologi.v15i2.5701",
-          "url_doi": "https://doi.org/10.26594/teknologi.v15i2.5701",
-          "url_garuda": "https://garuda.kemdiktisaintek.go.id/documents/detail/5640796",
-          "url_artikel": "https://journal.unipdu.ac.id/index.php/teknologi/article/view/5701/1892",
-          "peringkat_sinta": null,
-          "status_indeks_scopus": null,
-          "garuda_document_id": "5640796",
-          "garuda_author_id": "1733344",
-          "halaman_sumber": 11,
-          "sinta_status_verifikasi": "belum_terverifikasi",
-          "sinta_bukti_url": null,
-          "jurnal_sinta_url": null,
-          "jurnal_sinta_peringkat_terkini": null,
-          "scopus_status_verifikasi": "belum_terverifikasi",
-          "scopus_eid": null,
-          "scopus_url": null,
-          "scopus_bukti_url": null,
-          "jurnal_sinta_status_verifikasi": "nama_belum_ditemukan"
-        },
-        {
           "judul": "Implementasi Metode ROC dan MABAC pada Aplikasi Pemberian Sanksi Pelanggaran Kedisiplinan Siswa",
           "penulis": "Siregar, Muharram Soleh; R, Rakhmat Kurniawan",
           "jurnal": "CESS (Journal of Computer Engineering, System and Science) Vol. 10 No. 2 (2025): Juli 2025",
@@ -9457,7 +9530,7 @@
           "status_indeks_scopus": null,
           "garuda_document_id": "5653505",
           "garuda_author_id": "1733344",
-          "halaman_sumber": 12,
+          "halaman_sumber": 11,
           "sinta_status_verifikasi": "belum_terverifikasi",
           "sinta_bukti_url": null,
           "jurnal_sinta_url": "https://sinta.kemdiktisaintek.go.id/journals/profile/207",
@@ -9702,7 +9775,7 @@
           "status_indeks_scopus": null,
           "garuda_document_id": "6140162",
           "garuda_author_id": "1733344",
-          "halaman_sumber": 13,
+          "halaman_sumber": 12,
           "sinta_status_verifikasi": "belum_terverifikasi",
           "sinta_bukti_url": null,
           "jurnal_sinta_url": "https://sinta.kemdiktisaintek.go.id/journals/profile/8054",
@@ -9949,7 +10022,7 @@
           "status_indeks_scopus": null,
           "garuda_document_id": "5623970",
           "garuda_author_id": "1733344",
-          "halaman_sumber": 14,
+          "halaman_sumber": 13,
           "sinta_status_verifikasi": "belum_terverifikasi",
           "sinta_bukti_url": null,
           "jurnal_sinta_url": "https://sinta.kemdiktisaintek.go.id/journals/profile/9602",
@@ -10198,7 +10271,7 @@
           "status_indeks_scopus": null,
           "garuda_document_id": "6647736",
           "garuda_author_id": "1733344",
-          "halaman_sumber": 15,
+          "halaman_sumber": 14,
           "sinta_status_verifikasi": "belum_terverifikasi",
           "sinta_bukti_url": null,
           "jurnal_sinta_url": "https://sinta.kemdiktisaintek.go.id/journals/profile/7353",
@@ -10406,6 +10479,30 @@
           "scopus_url": null,
           "scopus_bukti_url": null,
           "jurnal_sinta_status_verifikasi": "nama_belum_ditemukan"
+        },
+        {
+          "judul": "Aplikasi Penjualan Dengan Metode Cross Selling Pada Toko Roti Mayco Bread",
+          "penulis": "Ayyina Nurhidayah Ayyina; Rakhmat Kurniawan",
+          "jurnal": "TEKNOLOGI: Jurnal Ilmiah Sistem Informasi Vol 15 No 2 (2025): July",
+          "tahun": 2025,
+          "doi": "10.26594/teknologi.v15i2.5701",
+          "url_doi": "https://doi.org/10.26594/teknologi.v15i2.5701",
+          "url_garuda": "https://garuda.kemdiktisaintek.go.id/documents/detail/5640796",
+          "url_artikel": "https://journal.unipdu.ac.id/index.php/teknologi/article/view/5701/1892",
+          "peringkat_sinta": null,
+          "status_indeks_scopus": null,
+          "garuda_document_id": "5640796",
+          "garuda_author_id": "1733344",
+          "halaman_sumber": 15,
+          "sinta_status_verifikasi": "belum_terverifikasi",
+          "sinta_bukti_url": null,
+          "jurnal_sinta_url": null,
+          "jurnal_sinta_peringkat_terkini": null,
+          "scopus_status_verifikasi": "belum_terverifikasi",
+          "scopus_eid": null,
+          "scopus_url": null,
+          "scopus_bukti_url": null,
+          "jurnal_sinta_status_verifikasi": "nama_belum_ditemukan"
         }
       ],
       "rekap_sinta": {
@@ -10434,7 +10531,7 @@
       ],
       "perlu_verifikasi_identitas_garuda": false,
       "status": "lengkap",
-      "jumlah_artikel_terambil": 46,
+      "jumlah_artikel_terambil": 47,
       "metrik_sinta": null,
       "metrik_sinta_status": "HTTP 403, dihentikan tanpa mencoba menghindari pembatasan",
       "publikasi_garuda": [
@@ -11572,6 +11669,31 @@
           "scopus_bukti_url": null,
           "jurnal_sinta_status_verifikasi": "profil_jurnal_resmi_terindeks",
           "jurnal_sinta_diperiksa": "2026-11-22"
+        },
+        {
+          "judul": "Religious Hate Speech Detection Using Naïve Bayes for Religious Moderation on Social Media X",
+          "penulis": "Aidil Halim Lubis; Ismail Ismail; Dodyk Fahlome; Dio Ananda",
+          "jurnal": "Journal of Computer Science and Informatics Engineering Vol 5 No 4 (2026)",
+          "tahun": 2026,
+          "doi": "10.55537/cosie.v5i4.1978",
+          "url_doi": "https://doi.org/10.55537/cosie.v5i4.1978",
+          "url_garuda": "https://garuda.kemdiktisaintek.go.id/documents/detail/6940073",
+          "url_artikel": "https://journal.aira.or.id/cosie/article/view/1978/933",
+          "peringkat_sinta": null,
+          "status_indeks_scopus": null,
+          "garuda_document_id": "6940073",
+          "garuda_author_id": "621444",
+          "halaman_sumber": 5,
+          "sinta_status_verifikasi": "belum_terverifikasi",
+          "sinta_bukti_url": null,
+          "jurnal_sinta_url": "https://sinta.kemdiktisaintek.go.id/journals/profile/15325",
+          "jurnal_sinta_peringkat_terkini": 4,
+          "scopus_status_verifikasi": "belum_terverifikasi",
+          "scopus_eid": null,
+          "scopus_url": null,
+          "scopus_bukti_url": null,
+          "jurnal_sinta_status_verifikasi": "profil_jurnal_resmi_terindeks",
+          "jurnal_sinta_diperiksa": "2026-11-22"
         }
       ],
       "rekap_sinta": {
@@ -11581,12 +11703,12 @@
         "S4": 0,
         "S5": 0,
         "S6": 0,
-        "belum_terverifikasi": 46
+        "belum_terverifikasi": 47
       },
       "publikasi_scopus": [],
       "rekap_scopus": {
         "terverifikasi": 0,
-        "belum_terverifikasi": 46
+        "belum_terverifikasi": 47
       }
     },
     {
@@ -12022,7 +12144,7 @@
       ],
       "perlu_verifikasi_identitas_garuda": false,
       "status": "lengkap",
-      "jumlah_artikel_terambil": 87,
+      "jumlah_artikel_terambil": 89,
       "metrik_sinta": null,
       "metrik_sinta_status": "HTTP 403, dihentikan tanpa mencoba menghindari pembatasan",
       "publikasi_garuda": [
@@ -14166,6 +14288,55 @@
           "scopus_url": null,
           "scopus_bukti_url": null,
           "jurnal_sinta_status_verifikasi": "nama_belum_ditemukan"
+        },
+        {
+          "judul": "Sistem Kendali Otomatis Greenhouse Berbasis Arduino dengan Algoritma Fuzzy Logic untuk Optimasi Pertumbuhan Tanaman",
+          "penulis": "Kifyan Rifandi; Puji Sari Ramadhan; Rini Kustini",
+          "jurnal": "Jurnal Sistem Komputer Triguna Dharma (JURSIK TGD) Vol. 5 No. 6 (2026): JURSIK TGD EDISI NOVEMBER",
+          "tahun": 2026,
+          "doi": "10.53513/jursik.v5i6.12121",
+          "url_doi": "https://doi.org/10.53513/jursik.v5i6.12121",
+          "url_garuda": "https://garuda.kemdiktisaintek.go.id/documents/detail/6910868",
+          "url_artikel": "https://ojs.trigunadharma.ac.id/index.php/jskom/article/view/12121/3631",
+          "peringkat_sinta": null,
+          "status_indeks_scopus": null,
+          "garuda_document_id": "6910868",
+          "garuda_author_id": "2469503",
+          "halaman_sumber": 9,
+          "sinta_status_verifikasi": "belum_terverifikasi",
+          "sinta_bukti_url": null,
+          "jurnal_sinta_url": null,
+          "jurnal_sinta_peringkat_terkini": null,
+          "scopus_status_verifikasi": "belum_terverifikasi",
+          "scopus_eid": null,
+          "scopus_url": null,
+          "scopus_bukti_url": null,
+          "jurnal_sinta_status_verifikasi": "nama_belum_ditemukan"
+        },
+        {
+          "judul": "Segmentasi Perbandingan Metode Sobel Dan Canny Dalam Deteksi Tepi Citra Telapak Tangan",
+          "penulis": "Agus Setiawan Sihombing; Puji Sari Ramadhan; Elfitriani",
+          "jurnal": "Jurnal Sistem Informasi Triguna Dharma (JURSI TGD) Vol. 5 No. 6 (2026): EDISI NOVEMBER 2026",
+          "tahun": 2026,
+          "doi": "10.53513/jursi.v5i6.12065",
+          "url_doi": "https://doi.org/10.53513/jursi.v5i6.12065",
+          "url_garuda": "https://garuda.kemdiktisaintek.go.id/documents/detail/6912440",
+          "url_artikel": "https://ojs.trigunadharma.ac.id/index.php/jsi/article/view/12065/3611",
+          "peringkat_sinta": null,
+          "status_indeks_scopus": null,
+          "garuda_document_id": "6912440",
+          "garuda_author_id": "2469503",
+          "halaman_sumber": 9,
+          "sinta_status_verifikasi": "belum_terverifikasi",
+          "sinta_bukti_url": null,
+          "jurnal_sinta_url": "https://sinta.kemdiktisaintek.go.id/journals/profile/12475",
+          "jurnal_sinta_peringkat_terkini": 4,
+          "scopus_status_verifikasi": "belum_terverifikasi",
+          "scopus_eid": null,
+          "scopus_url": null,
+          "scopus_bukti_url": null,
+          "jurnal_sinta_status_verifikasi": "profil_jurnal_resmi_terindeks",
+          "jurnal_sinta_diperiksa": "2026-11-22"
         }
       ],
       "rekap_sinta": {
@@ -14175,19 +14346,19 @@
         "S4": 0,
         "S5": 0,
         "S6": 0,
-        "belum_terverifikasi": 87
+        "belum_terverifikasi": 89
       },
       "publikasi_scopus": [],
       "rekap_scopus": {
         "terverifikasi": 0,
-        "belum_terverifikasi": 87
+        "belum_terverifikasi": 89
       }
     }
   ],
-  "sinta_pencocokan_utc": "2026-11-22T06:52:23.634759+00:00",
+  "sinta_pencocokan_utc": "2026-12-01T10:58:25.170465+00:00",
   "sinta_metode": "Peringkat terkini jurnal dari katalog profil SINTA resmi; akreditasi artikel hanya dari bukti DOI spesifik atau SK historis terverifikasi",
   "catatan_sinta": "Peringkat jurnal terkini berbeda dari peringkat saat artikel terbit; tanda belum terverifikasi bukan berarti jurnal tidak terakreditasi.",
-  "scopus_pencocokan_utc": "2026-11-22T06:52:23.546413+00:00",
+  "scopus_pencocokan_utc": "2026-12-01T10:58:25.112488+00:00",
   "scopus_metode": "Verifikasi DOI melalui API resmi Elsevier atau bukti Scopus ber-EID yang disahkan",
   "catatan_scopus": "Tanpa akses API, belum terverifikasi bukan berarti tidak terindeks. Daftar dibatasi artikel yang ada di GARUDA."
 }

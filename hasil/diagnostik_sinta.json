@@ -1,12 +1,12 @@
 {
-  "diperbarui_utc": "2026-11-22T06:48:54.758696+00:00",
+  "diperbarui_utc": "2026-12-01T10:55:05.778119+00:00",
   "dosen": [
     {
       "profil_garuda_terkonfirmasi": true,
       "slug": "siddik",
       "nama": "Muhammad Siddik Hasibuan",
       "sinta_id": "5983919",
-      "jumlah_artikel": 90,
+      "jumlah_artikel": 93,
       "status": "lengkap",
       "profil_garuda": [
         {
@@ -70,6 +70,12 @@
             {
               "page": 10,
               "http_status": 200,
+              "count": 3,
+              "new": 3
+            },
+            {
+              "page": 11,
+              "http_status": 200,
               "count": 0,
               "new": 0
             }
@@ -90,7 +96,7 @@
       "slug": "dedi",
       "nama": "Muhammad Dedi Irawan",
       "sinta_id": "6054939",
-      "jumlah_artikel": 180,
+      "jumlah_artikel": 181,
       "status": "lengkap",
       "profil_garuda": [
         {
@@ -207,6 +213,12 @@
             },
             {
               "page": 19,
+              "http_status": 200,
+              "count": 1,
+              "new": 1
+            },
+            {
+              "page": 20,
               "http_status": 200,
               "count": 0,
               "new": 0
@@ -348,7 +360,7 @@
       "slug": "aidil",
       "nama": "Aidil Halim Lubis",
       "sinta_id": "6795618",
-      "jumlah_artikel": 46,
+      "jumlah_artikel": 47,
       "status": "lengkap",
       "profil_garuda": [
         {
@@ -382,8 +394,8 @@
             {
               "page": 5,
               "http_status": 200,
-              "count": 6,
-              "new": 6
+              "count": 7,
+              "new": 7
             },
             {
               "page": 6,
@@ -450,7 +462,7 @@
       "slug": "puji",
       "nama": "Puji Sari Ramadhan",
       "sinta_id": "6089755",
-      "jumlah_artikel": 87,
+      "jumlah_artikel": 89,
       "status": "lengkap",
       "profil_garuda": [
         {
@@ -508,8 +520,8 @@
             {
               "page": 9,
               "http_status": 200,
-              "count": 7,
-              "new": 7
+              "count": 9,
+              "new": 9
             },
             {
               "page": 10,

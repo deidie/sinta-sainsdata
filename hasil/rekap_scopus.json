@@ -1,19 +1,22 @@
 {
-  "diperbarui_utc": "2026-11-22T06:52:23.546413+00:00",
-  "total_rekaman": 568,
+  "diperbarui_utc": "2026-12-01T10:58:25.112488+00:00",
+  "total_rekaman": 575,
   "artikel_scopus_terverifikasi": 0,
-  "artikel_belum_terverifikasi": 568,
+  "artikel_belum_terverifikasi": 575,
   "dosen": [
     {
       "slug": "siddik",
       "nama": "Muhammad Siddik Hasibuan",
       "rekap": {
         "terverifikasi": 0,
-        "belum_terverifikasi": 90
+        "belum_terverifikasi": 93
       },
       "per_tahun": {
+        "2027": {
+          "belum_terverifikasi": 1
+        },
         "2026": {
-          "belum_terverifikasi": 9
+          "belum_terverifikasi": 11
         },
         "2025": {
           "belum_terverifikasi": 10
@@ -52,7 +55,7 @@
       "nama": "Muhammad Dedi Irawan",
       "rekap": {
         "terverifikasi": 0,
-        "belum_terverifikasi": 180
+        "belum_terverifikasi": 181
       },
       "per_tahun": {
         "2026": {
@@ -77,7 +80,7 @@
           "belum_terverifikasi": 9
         },
         "2019": {
-          "belum_terverifikasi": 3
+          "belum_terverifikasi": 4
         },
         "2018": {
           "belum_terverifikasi": 5
@@ -129,11 +132,11 @@
       "nama": "Aidil Halim Lubis",
       "rekap": {
         "terverifikasi": 0,
-        "belum_terverifikasi": 46
+        "belum_terverifikasi": 47
       },
       "per_tahun": {
         "2026": {
-          "belum_terverifikasi": 4
+          "belum_terverifikasi": 5
         },
         "2025": {
           "belum_terverifikasi": 11
@@ -185,11 +188,11 @@
       "nama": "Puji Sari Ramadhan",
       "rekap": {
         "terverifikasi": 0,
-        "belum_terverifikasi": 87
+        "belum_terverifikasi": 89
       },
       "per_tahun": {
         "2026": {
-          "belum_terverifikasi": 11
+          "belum_terverifikasi": 13
         },
         "2025": {
           "belum_terverifikasi": 10
@@ -219,8 +222,11 @@
     }
   ],
   "rekap_tahunan": {
+    "2027": {
+      "belum_terverifikasi": 1
+    },
     "2026": {
-      "belum_terverifikasi": 55
+      "belum_terverifikasi": 60
     },
     "2025": {
       "belum_terverifikasi": 107
@@ -241,7 +247,7 @@
       "belum_terverifikasi": 22
     },
     "2019": {
-      "belum_terverifikasi": 19
+      "belum_terverifikasi": 20
     },
     "2018": {
       "belum_terverifikasi": 12

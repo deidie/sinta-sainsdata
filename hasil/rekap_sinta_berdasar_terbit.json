@@ -1,12 +1,12 @@
 {
   "versi": 1,
-  "diperiksa_tanggal": "2026-11-22",
+  "diperiksa_tanggal": "2026-12-01",
   "metode": "Peringkat saat terbit berdasarkan DOI SINTA atau bukti periode jurnal; tidak mengasumsikan peringkat jurnal terkini berlaku historis.",
   "rekap_prodi": {
-    "garuda_unik": 499,
-    "jurnal_dipadan_peringkat_terkini": 310,
+    "garuda_unik": 506,
+    "jurnal_dipadan_peringkat_terkini": 313,
     "publikasi_sinta_saat_terbit_terverifikasi": 11,
-    "belum_divalidasi_periode": 488,
+    "belum_divalidasi_periode": 495,
     "peringkat": {
       "S1": 0,
       "S2": 3,
@@ -18,8 +18,19 @@
   },
   "tabel_per_tahun": [
     {
+      "tahun": 2027,
+      "publikasi": 1,
+      "terverifikasi_terbit": 0,
+      "S1": 0,
+      "S2": 0,
+      "S3": 0,
+      "S4": 0,
+      "S5": 0,
+      "S6": 0
+    },
+    {
       "tahun": 2026,
-      "publikasi": 53,
+      "publikasi": 58,
       "terverifikasi_terbit": 9,
       "S1": 0,
       "S2": 1,
@@ -96,7 +107,7 @@
     },
     {
       "tahun": 2019,
-      "publikasi": 19,
+      "publikasi": 20,
       "terverifikasi_terbit": 0,
       "S1": 0,
       "S2": 0,
@@ -154,7 +165,7 @@
     {
       "slug": "siddik",
       "nama": "Muhammad Siddik Hasibuan",
-      "total_publikasi_garuda": 90,
+      "total_publikasi_garuda": 93,
       "terverifikasi_terbit": 0,
       "S1": 0,
       "S2": 0,
@@ -166,7 +177,7 @@
     {
       "slug": "dedi",
       "nama": "Muhammad Dedi Irawan",
-      "total_publikasi_garuda": 180,
+      "total_publikasi_garuda": 181,
       "terverifikasi_terbit": 4,
       "S1": 0,
       "S2": 4,
@@ -190,7 +201,7 @@
     {
       "slug": "aidil",
       "nama": "Aidil Halim Lubis",
-      "total_publikasi_garuda": 46,
+      "total_publikasi_garuda": 47,
       "terverifikasi_terbit": 0,
       "S1": 0,
       "S2": 0,
@@ -214,7 +225,7 @@
     {
       "slug": "puji",
       "nama": "Puji Sari Ramadhan",
-      "total_publikasi_garuda": 87,
+      "total_publikasi_garuda": 89,
       "terverifikasi_terbit": 0,
       "S1": 0,
       "S2": 0,
