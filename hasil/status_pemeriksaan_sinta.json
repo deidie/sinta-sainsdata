@@ -1,13 +1,13 @@
 {
   "versi": 1,
-  "diperiksa_utc": "2026-11-21T18:03:55.716870+00:00",
+  "diperiksa_utc": "2026-12-02T22:51:12.863655+00:00",
   "sumber": "Profil jurnal SINTA publik (tanpa autentikasi)",
-  "jumlah_katalog": 52,
+  "jumlah_katalog": 59,
   "jumlah_permintaan": 1,
   "akses_dibatasi": true,
   "rekap_status": {
     "akses_dibatasi": 1,
-    "tidak_diperiksa_karena_pembatasan": 51
+    "tidak_diperiksa_karena_pembatasan": 58
   },
   "jurnal": [
     {
@@ -371,6 +371,55 @@
       "nama": "JURNAL FASILKOM",
       "profil_sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/10086",
       "peringkat_tercatat": 4,
+      "status": "tidak_diperiksa_karena_pembatasan",
+      "http_status": null
+    },
+    {
+      "nama": "Jurnal Teknologi Informasi dan Ilmu Komputer",
+      "profil_sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1093",
+      "peringkat_tercatat": 2,
+      "status": "tidak_diperiksa_karena_pembatasan",
+      "http_status": null
+    },
+    {
+      "nama": "Indonesian Journal of Information Systems",
+      "profil_sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/7848",
+      "peringkat_tercatat": 2,
+      "status": "tidak_diperiksa_karena_pembatasan",
+      "http_status": null
+    },
+    {
+      "nama": "JSINBIS (Jurnal Sistem Informasi Bisnis)",
+      "profil_sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1074",
+      "peringkat_tercatat": 2,
+      "status": "tidak_diperiksa_karena_pembatasan",
+      "http_status": null
+    },
+    {
+      "nama": "Journal of Information System and Informatics",
+      "profil_sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/7045",
+      "peringkat_tercatat": 2,
+      "status": "tidak_diperiksa_karena_pembatasan",
+      "http_status": null
+    },
+    {
+      "nama": "Jurnal Teknik Informatika (Jutif)",
+      "profil_sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/8538",
+      "peringkat_tercatat": 2,
+      "status": "tidak_diperiksa_karena_pembatasan",
+      "http_status": null
+    },
+    {
+      "nama": "SPEKTA (Jurnal Pengabdian Kepada Masyarakat : Teknologi dan Aplikasi)",
+      "profil_sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/10609",
+      "peringkat_tercatat": 2,
+      "status": "tidak_diperiksa_karena_pembatasan",
+      "http_status": null
+    },
+    {
+      "nama": "JURNAL INFOTEL",
+      "profil_sinta": "https://sinta.kemdiktisaintek.go.id/journals/profile/1170",
+      "peringkat_tercatat": 1,
       "status": "tidak_diperiksa_karena_pembatasan",
       "http_status": null
     }
