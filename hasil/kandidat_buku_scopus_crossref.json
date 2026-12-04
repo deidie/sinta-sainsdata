@@ -1,5 +1,5 @@
 {
-  "diperbarui_utc": "2026-11-21T19:13:35.046255+00:00",
+  "diperbarui_utc": "2026-12-04T13:42:01.160957+00:00",
   "sumber": "Crossref query.author and filter book/book-chapter (bukan bukti indeksasi Scopus)",
   "diagnostik": [
     {
@@ -19,9 +19,9 @@
     {
       "slug": "dedi",
       "type": "book-chapter",
-      "http": 429,
-      "returned": 0,
-      "matched_author_exact": 0
+      "http": 200,
+      "returned": 100,
+      "matched_author_exact": 1
     },
     {
       "slug": "dedi",
@@ -61,8 +61,8 @@
     {
       "slug": "ika",
       "type": "book-chapter",
-      "http": 429,
-      "returned": 0,
+      "http": 200,
+      "returned": 100,
       "matched_author_exact": 0
     },
     {
@@ -75,8 +75,8 @@
     {
       "slug": "puji",
       "type": "book-chapter",
-      "http": 429,
-      "returned": 0,
+      "http": 200,
+      "returned": 100,
       "matched_author_exact": 0
     },
     {
@@ -87,7 +87,7 @@
       "matched_author_exact": 0
     }
   ],
-  "jumlah_kandidat": 2,
+  "jumlah_kandidat": 3,
   "publikasi": [
     {
       "judul": "AI for Inclusion: Sign Language Recognition to Support Hajj Pilgrims",
@@ -103,6 +103,21 @@
       ],
       "jenis_crossref": "book-chapter",
       "bukti_crossref": "https://doi.org/10.1201/9781003662433-18"
+    },
+    {
+      "judul": "Future Trends in Intelligent Construction Monitoring Technologies",
+      "doi": "10.4018/979-8-3373-9245-5.ch010",
+      "tahun": 2026,
+      "jurnal": "Intelligent Construction Monitoring Systems",
+      "isbn": [
+        "9798337392455",
+        "9798337392479"
+      ],
+      "dosen": [
+        "dedi"
+      ],
+      "jenis_crossref": "book-chapter",
+      "bukti_crossref": "https://doi.org/10.4018/979-8-3373-9245-5.ch010"
     },
     {
       "judul": "Smart Machine Learning Approaches for Detection of Malicious Unified Resource Locator: Towards Sustainable Cybersecurity Systems",

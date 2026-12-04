@@ -1,8 +1,8 @@
 {
   "versi": 1,
-  "diperbarui_utc": "2026-11-21T19:14:18.503800+00:00",
+  "diperbarui_utc": "2026-12-04T13:42:36.577505+00:00",
   "judul_data": "Kecocokan SUMBER Scopus (bukan bukti dokumen individual)",
-  "jumlah_kecocokan_sumber": 2,
+  "jumlah_kecocokan_sumber": 3,
   "daftar_kecocokan_sumber": [
     {
       "judul": "Genetic algorithm-optimized BERTopic with SHAP explainability for institutional research trend analysis",
@@ -35,6 +35,25 @@
       "source_id": "21101199360",
       "bukti_url": "https://www.scopus.com/sourceid/21101199360",
       "cakupan_tahun": "tahun_masuk_daftar_cakupan"
+    },
+    {
+      "judul": "Future Trends in Intelligent Construction Monitoring Technologies",
+      "tahun": 2026,
+      "doi": "10.4018/979-8-3373-9245-5.ch010",
+      "isbn": [
+        "9798337392455",
+        "9798337392479"
+      ],
+      "dosen": [
+        "dedi"
+      ],
+      "status": "sumber_buku_scopus_cocok_belum_bukti_dokumen",
+      "scopus_eid": null,
+      "jenis": "buku_atau_bab",
+      "sumber_scopus": "Intelligent Construction Monitoring Systems: Real-Time Safety, Environmental Prediction, and Risk Management",
+      "source_id": "21101419361",
+      "bukti_url": "https://www.elsevier.com/products/scopus/content",
+      "cakupan_tahun": null
     }
   ],
   "kandidat_buku_lain": [
@@ -52,6 +71,21 @@
       "jenis": "bab_buku",
       "bukti_crossref": "https://doi.org/10.1201/9781003662433-18",
       "status": "kandidat_crossref_belum_scopus"
+    },
+    {
+      "judul": "Future Trends in Intelligent Construction Monitoring Technologies",
+      "tahun": 2026,
+      "doi": "10.4018/979-8-3373-9245-5.ch010",
+      "isbn": [
+        "9798337392455",
+        "9798337392479"
+      ],
+      "dosen": [
+        "dedi"
+      ],
+      "jenis": "bab_buku",
+      "bukti_crossref": "https://doi.org/10.4018/979-8-3373-9245-5.ch010",
+      "status": "sumber_buku_scopus_cocok_belum_bukti_dokumen"
     },
     {
       "judul": "Smart Machine Learning Approaches for Detection of Malicious Unified Resource Locator: Towards Sustainable Cybersecurity Systems",
