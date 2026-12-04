@@ -1,34 +1,34 @@
 {
   "versi": 1,
-  "diperiksa_utc": "2026-11-21T18:15:43.599302+00:00",
+  "diperiksa_utc": "2026-12-04T02:27:57.681711+00:00",
   "sumber": "Elsevier Scopus Search API, pencocokan DOI dan EID",
   "api_key_tersedia": false,
-  "total_rekaman_garuda_per_dosen": 430,
-  "jumlah_doi_unik_untuk_diperiksa": 391,
+  "total_rekaman_garuda_per_dosen": 575,
+  "jumlah_doi_unik_untuk_diperiksa": 479,
   "dosen": {
     "siddik": {
-      "rekaman_garuda": 80,
-      "punya_doi": 76
+      "rekaman_garuda": 93,
+      "punya_doi": 89
     },
     "dedi": {
-      "rekaman_garuda": 164,
-      "punya_doi": 156
+      "rekaman_garuda": 181,
+      "punya_doi": 173
     },
     "rakhmat": {
-      "rekaman_garuda": 131,
-      "punya_doi": 117
+      "rekaman_garuda": 149,
+      "punya_doi": 135
     },
     "aidil": {
-      "rekaman_garuda": 37,
-      "punya_doi": 36
+      "rekaman_garuda": 47,
+      "punya_doi": 46
     },
     "ika": {
       "rekaman_garuda": 16,
       "punya_doi": 12
     },
     "puji": {
-      "rekaman_garuda": 2,
-      "punya_doi": 2
+      "rekaman_garuda": 89,
+      "punya_doi": 88
     }
   },
   "status": "belum_dikonfigurasi",
